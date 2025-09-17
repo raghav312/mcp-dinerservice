@@ -92,7 +92,7 @@ class GitHubClient:
 
 class MCPServer:
     def __init__(self):
-        self.github_client = GitHubClient(token="ghp_ZvjzqEklNGq5qvrc4P4BD3BU70RtDI1dREMOVED")
+        self.github_client = GitHubClient(token="")
         self.current_repo = None
         
     async def handle_request(self, request: Dict[str, Any]) -> Dict[str, Any]:
